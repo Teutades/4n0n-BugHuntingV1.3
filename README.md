@@ -2,9 +2,21 @@
 
    4n0n-BugHunting V1.3 is a comprehensive toolkit designed for penetration testing and vulnerability assessment. This project is tailored for cybersecurity professionals and offers an extensive suite of testing modules, including SQL Injection, SSH, XSS, CSRF, RCE, LFI, and more. Featuring advanced capabilities such as encrypted logging, anonymity via Tor, and stealth scanning techniques, this tool enables security teams to identify and mitigate potential risks efficiently and securely.
 
+   ![pipeline](https://img.shields.io/badge/pipeline-passed-brightgreen)
+   ![Stars](https://img.shields.io/github/stars/EastTimorGhostSecurity?style=social)
+   ![License](https://img.shields.io/badge/license-MIT-blue)
+   
+   ![My Photo](./template.png)
+   
 Install Dependencies
 
        pip3 install paramiko requests colorama jinja2 cryptography pysocks dnspython urllib3
+
+🐳 Run Whit Docker
+
+       docker build -t bughunter .
+
+       docker run -it --rm --network host bughunter
 
 📱 Termux (Android)
 
@@ -40,4 +52,4 @@ Install Dependencies
 
 Contributions & Contact 🤝
 
-      Contributions, suggestions, and bug reports are highly welcome! Please submit a pull request or open an issue if you encounter any problems. For further inquiries or more information about the team, feel free to reach out via Telegram:https://t.me/Easttimor_ghostsec
+Contributions, suggestions, and bug reports are highly welcome! Please submit a pull request or open an issue if you encounter any problems. For further inquiries or more information about the team, feel free to reach out via Telegram:https://t.me/Easttimor_ghostsec
